@@ -1,0 +1,11 @@
+---
+title: "International Research in Baker Preserve"
+date: "2023-04-21T06:42:00-04:00"
+excerpt: "Baker Preserve is a study site for an international research project investigating the role bedrock has on forest soil nutrient and carbon cycling. This project is a collaboration between soil researchers Jared DeForest, PhD (Ohio University) and Friederike Lang, PhD (University of Freiburg, Germany). Baker Preserve is unusual in that it has both limestone and…"
+image: {"src": "/wp-content/uploads/2023/04/IMG_7351.jpg", "width": 864, "height": 528, "alt": "International Research in Baker Preserve", "srcset": "/wp-content/uploads/2023/04/IMG_7351.jpg 864w, /wp-content/uploads/2023/04/IMG_7351-300x183.jpg 300w, /wp-content/uploads/2023/04/IMG_7351-768x469.jpg 768w", "sizes": "auto, (max-width: 864px) 100vw, 864px"}
+wpId: 4004
+bodyClass: "wp-singular post-template-default single single-post postid-4004 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-athensconservancy"
+---
+<p><img fetchpriority="high" decoding="async" class="size-medium wp-image-4006 alignleft" src="/wp-content/uploads/2023/04/soil-research-300x276.png" alt="" width="300" height="276" srcset="/wp-content/uploads/2023/04/soil-research-300x276.png 300w, /wp-content/uploads/2023/04/soil-research.png 521w" sizes="(max-width: 300px) 100vw, 300px" />Baker Preserve is a study site for an international research project investigating the role bedrock has on forest soil nutrient and carbon cycling. This project is a collaboration between soil researchers Jared DeForest, PhD (Ohio University) and Friederike Lang, PhD (University of Freiburg, Germany).</p>
+<p>Baker Preserve is unusual in that it has both limestone and silica bedrock in close proximity. The soils derived from these two kinds of bedrock will be compared to similar soils in Germany’s Black Forest and the Swiss Jura Mountains. This is an observational study and will have no impact on the environment. Results of this study will provide evidence on the influence soil bedrock has on the capacity of forest soils to store carbon and mitigate climate change.</p>
+<p>Athens Conservancy welcomes environmental research in our preserves and conservation easements, provided it does not negatively impact the land and its biodiversity.</p>

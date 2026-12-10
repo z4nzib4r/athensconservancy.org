@@ -1,0 +1,13 @@
+---
+title: "Hometown Hero: Conservancy Volunteers Help Sustain Local Environment"
+date: "2019-10-27T19:08:31-04:00"
+excerpt: "The Athens Conservancy is deeply honored to receive the 2019 Group Hometown Hero Award.  The American Red Cross of Southeastern Ohio’s Athens office organizes the annual Hometown Hero Program and solicits nominations in a variety of “Hero” categories.  Our nominator, Char Rae, wrote “The Athens Conservancy Board of Directors’ knowledge, skill, and dedication create a…"
+image: {"src": "/wp-content/uploads/2019/10/Hometown-heroFeatImage.jpg", "width": 727, "height": 514, "alt": "Hometown Hero: Conservancy Volunteers Help Sustain Local Environment", "srcset": "/wp-content/uploads/2019/10/Hometown-heroFeatImage.jpg 727w, /wp-content/uploads/2019/10/Hometown-heroFeatImage-300x212.jpg 300w", "sizes": "auto, (max-width: 727px) 100vw, 727px"}
+wpId: 1656
+bodyClass: "wp-singular post-template-default single single-post postid-1656 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-athensconservancy"
+---
+<p class="wp-block-paragraph">The Athens Conservancy is deeply honored to receive the 2019 Group Hometown Hero Award.  The American Red Cross of Southeastern Ohio’s Athens office organizes the annual Hometown Hero Program and solicits nominations in a variety of “Hero” categories.  Our nominator, Char Rae, wrote “The Athens Conservancy Board of Directors’ knowledge, skill, and dedication create a legacy for our county, preserving nature and green space for current and future residents, including native species of wildlife and plants.”   Thank you!</p>
+<p class="wp-block-paragraph">You can read our story written by Heather Willard, Messenger Staff Journalist, in the Tuesday, October 1<sup>st</sup> edition on page A1. <a href="https://www.athensmessenger.com/multimedia/hometown-heroes/collection_fde172d3-b4d9-5757-ad5f-ad2d3991f674.html ">https://www.athensmessenger.com/multimedia/hometown-heroes/collection_fde172d3-b4d9-5757-ad5f-ad2d3991f674.html </a> , tab 9</p>
+<div class="wp-block-image">
+<figure class="aligncenter is-resized"><img fetchpriority="high" decoding="async" class="wp-image-1662 aligncenter" src="/wp-content/uploads/2019/10/Hometown-hero-photo-1-1024x794.jpg" alt="" width="512" height="397" srcset="/wp-content/uploads/2019/10/Hometown-hero-photo-1-1024x794.jpg 1024w, /wp-content/uploads/2019/10/Hometown-hero-photo-1-300x233.jpg 300w, /wp-content/uploads/2019/10/Hometown-hero-photo-1-768x596.jpg 768w, /wp-content/uploads/2019/10/Hometown-hero-photo-1.jpg 1200w" sizes="(max-width: 512px) 100vw, 512px" /></figure>
+</div>

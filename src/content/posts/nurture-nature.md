@@ -1,0 +1,11 @@
+---
+title: "Nurture nature with us!"
+date: "2021-06-27T15:31:04-04:00"
+excerpt: "Love nature? We welcome new members – like you! – to help Athens Conservancy preserve and nurture special spaces for people to explore and enjoy. It’s easy to join us – just click our donate tab for details! Your membership and donations help protect lands in Athens County and surrounding areas, where our preserves and…"
+image: {"src": "/wp-content/uploads/2021/06/peach-4-2-1.jpg", "width": 720, "height": 460, "alt": "Nurture nature with us!", "srcset": "/wp-content/uploads/2021/06/peach-4-2-1.jpg 720w, /wp-content/uploads/2021/06/peach-4-2-1-300x192.jpg 300w", "sizes": "auto, (max-width: 720px) 100vw, 720px"}
+wpId: 2750
+bodyClass: "wp-singular post-template-default single single-post postid-2750 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-athensconservancy"
+---
+<p><img fetchpriority="high" decoding="async" class="size-medium wp-image-2737 alignleft" src="/wp-content/uploads/2021/06/deep-hollow-dark-skies_5-300x225.jpg" alt="" width="300" height="225" srcset="/wp-content/uploads/2021/06/deep-hollow-dark-skies_5-300x225.jpg 300w, /wp-content/uploads/2021/06/deep-hollow-dark-skies_5-1024x768.jpg 1024w, /wp-content/uploads/2021/06/deep-hollow-dark-skies_5-768x576.jpg 768w, /wp-content/uploads/2021/06/deep-hollow-dark-skies_5.jpg 1200w" sizes="(max-width: 300px) 100vw, 300px" />Love nature? We welcome new members – like you! – to help Athens Conservancy preserve and nurture special spaces for people to explore and enjoy. It’s easy to join us – just click our <a href="/donate/">donate tab</a> for details!</p>
+<p>Your membership and donations help protect lands in Athens County and surrounding areas, where our preserves and conservation easements encompass nearly 2,900 acres, with more than 1,700 acres open to the public.</p>
+<p>Our lands are mostly forested and include ridge tops, stream bottoms, dramatic rock formations and beautiful vistas. They’re home to creatures like luna moths and box turtles, foxes and deer, fish and salamanders, bobcats and a bevy of bird species. The Conservancy owns and manages 12 nature preserves, 10 conservation easements and a portion of the Athens-Belpre Rail Trail. For more about each of our preserves, click on the Preserves pull-down menu.</p>

@@ -1,0 +1,43 @@
+---
+/**
+ * Regular pages (src/content/pages) and news posts (src/content/posts).
+ * Both live at the site root, exactly like the WordPress permalinks.
+ */
+import type { GetStaticPaths } from 'astro';
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageNoTitle from '../templates/PageNoTitle.astro';
+import PageDefault from '../templates/PageDefault.astro';
+import SinglePost from '../templates/SinglePost.astro';
+import { getPosts } from '../lib/posts';
+
+export const getStaticPaths = (async () => {
+  const pages = await getCollection('pages');
+  const posts = await getPosts();
+  return [
+    ...pages.map((entry) => ({ params: { slug: entry.id }, props: { kind: 'page' as const, entry } })),
+    ...posts.map((entry) => ({ params: { slug: entry.id }, props: { kind: 'post' as const, entry } })),
+  ];
+}) satisfies GetStaticPaths;
+
+const { kind, entry } = Astro.props;
+const { Content } = await render(entry);
+const data = entry.data;
+const docTitle = `${data.title} – Athens Conservancy`;
+const body = entry.body ?? '';
+const scripts: ('map' | 'slider')[] = [];
+if (body.includes('athcons-map-container')) scripts.push('map');
+if (body.includes('wp-block-makeiteasy-slider')) scripts.push('slider');
+const defaultBodyClass = kind === 'post'
+  ? 'wp-singular post-template-default single single-post single-format-standard wp-custom-logo wp-embed-responsive wp-theme-athensconservancy'
+  : 'wp-singular page-template page-template-page-no-title page wp-custom-logo wp-embed-responsive wp-theme-athensconservancy';
+---
+<BaseLayout title={docTitle} bodyClass={data.bodyClass ?? defaultBodyClass} pageCss={data.pageCss} scripts={scripts} skipBlockStyles={(data as any).skipBlockStyles}>
+  {kind === 'post' ? (
+    <SinglePost post={entry as any}><Content /></SinglePost>
+  ) : (entry.data as any).template === 'default' ? (
+    <PageDefault title={data.title} titleHtml={(data as any).titleHtml}><Content /></PageDefault>
+  ) : (
+    <PageNoTitle><Content /></PageNoTitle>
+  )}
+</BaseLayout>

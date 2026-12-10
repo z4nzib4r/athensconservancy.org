@@ -1,0 +1,31 @@
+---
+title: "Endowment Funds"
+template: "no-title"
+bodyClass: "wp-singular page-template page-template-page-no-title page page-id-6331 page-child parent-pageid-54 wp-custom-logo wp-embed-responsive wp-theme-athensconservancy"
+---
+<div class="wp-block-cover alignfull"><img fetchpriority="high" decoding="async" width="1024" height="307" class="wp-block-cover__image-background wp-image-89 size-large" alt="" src="/wp-content/uploads/2025/06/IMG_2788-1024x307.jpeg" data-object-fit="cover" srcset="/wp-content/uploads/2025/06/IMG_2788-1024x307.jpeg 1024w, /wp-content/uploads/2025/06/IMG_2788-300x90.jpeg 300w, /wp-content/uploads/2025/06/IMG_2788-768x230.jpeg 768w, /wp-content/uploads/2025/06/IMG_2788.jpeg 1440w" sizes="(max-width: 1024px) 100vw, 1024px" /><span aria-hidden="true" class="wp-block-cover__background has-main-background-color has-background-dim-30 has-background-dim"></span><div class="wp-block-cover__inner-container has-global-padding is-layout-constrained wp-block-cover-is-layout-constrained">
+<h1 class="wp-block-heading has-text-align-center has-x-large-font-size">Endowments and Other Funds</h1>
+</div></div>
+<p class="wp-block-paragraph">Athens Conservancy has two endowment funds, housed at local foundations. These long-term portfolios help provide sustainable support for our mission over the long term. Your gifts to either endowment fund are investments in Athens Conservancy’s future.</p>
+<div class="wp-block-columns are-vertically-aligned-center is-layout-flex wp-container-core-columns-is-layout-8d39b2df wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-vertically-aligned-center has-border-color has-main-accent-border-color is-layout-flow wp-container-core-column-is-layout-429d0c2f wp-block-column-is-layout-flow" style="border-width:3px;border-radius:5px;padding-top:var(--wp--preset--spacing--small);padding-right:var(--wp--preset--spacing--small);padding-bottom:var(--wp--preset--spacing--small);padding-left:var(--wp--preset--spacing--small);flex-basis:50%">
+<figure class="wp-block-image aligncenter size-full"><a href="https://host.nxt.blackbaud.com/donor-form?svcid=renxt&amp;formId=0d2bf84c-b8fe-46c2-81e6-885a11390808&amp;envid=p-vgg4a4GeTUqM63tRwa8OZA&amp;zone=usa" target="_blank" rel=" noreferrer noopener"><img decoding="async" width="298" height="298" src="/wp-content/uploads/2025/06/FAO-thumb-1.jpg" alt="Foundation for Appalachian Ohio" class="wp-image-6335" style="aspect-ratio:1;object-fit:contain" srcset="/wp-content/uploads/2025/06/FAO-thumb-1.jpg 298w, /wp-content/uploads/2025/06/FAO-thumb-1-150x150.jpg 150w" sizes="(max-width: 298px) 100vw, 298px" /></a></figure>
+<h4 class="wp-block-heading has-text-align-center"><a href="https://appalachianohio.org/fund/athens-conservancy-endowment-fund/" target="_blank" rel="noreferrer noopener"><strong>Athens Conservancy Endowment</strong> <strong>at the Foundation for Appalachian Ohio</strong></a></h4>
+</div>
+<div class="wp-block-column is-vertically-aligned-center has-border-color has-main-accent-border-color is-layout-flow wp-container-core-column-is-layout-499a3b32 wp-block-column-is-layout-flow" style="border-width:3px;padding-top:var(--wp--preset--spacing--small);padding-right:var(--wp--preset--spacing--small);padding-bottom:var(--wp--preset--spacing--small);padding-left:var(--wp--preset--spacing--small);flex-basis:50%">
+<figure class="wp-block-image aligncenter size-medium"><a href="https://columbusfdn.fcsuite.com/erp/donate/list/nonprofit?nonprofit_id=1911" target="_blank" rel=" noreferrer noopener"><img decoding="async" width="300" height="162" src="/wp-content/uploads/2025/06/TCF_logo_color-300x162.jpg" alt="The Columbus Foundation Logo" class="wp-image-6336" style="aspect-ratio:1;object-fit:contain" srcset="/wp-content/uploads/2025/06/TCF_logo_color-300x162.jpg 300w, /wp-content/uploads/2025/06/TCF_logo_color-768x414.jpg 768w, /wp-content/uploads/2025/06/TCF_logo_color.jpg 975w" sizes="(max-width: 300px) 100vw, 300px" /></a></figure>
+<h4 class="wp-block-heading has-text-align-center"><a href="https://columbusfdn.fcsuite.com/erp/donate/list/nonprofit?nonprofit_id=1911" data-type="link" data-id="https://columbusfdn.fcsuite.com/erp/donate/list/nonprofit?nonprofit_id=1911" target="_blank" rel="noreferrer noopener"><strong>Athens Conservancy Endowment at</strong> <strong>The Columbus Foundation</strong></a></h4>
+</div>
+</div>
+<p class="wp-block-paragraph">If you need more information, feel free to contact Victoria at <a href="mailto:victoria@athensconservancy.org">victoria@athensconservancy.org</a>.</p>
+<div class="wp-block-columns are-vertically-aligned-center is-layout-flex wp-container-core-columns-is-layout-8d39b2df wp-block-columns-is-layout-flex">
+<div class="wp-block-column is-vertically-aligned-center is-layout-flow wp-block-column-is-layout-flow">
+<h3 class="wp-block-heading"><strong>Memorial Fund for Land Conservation</strong></h3>
+<p class="wp-block-paragraph">The Selinde Roosenburg Memorial Fund was established in 2022 in memory of a passionate, local young woman and aspiring wildland firefighter. The fund supports Athens Conservancy’s land conservation efforts in southeastern Ohio. Selinde’s parents created the fund in memory of their daughter and to protect the forests and fields of Southeast Ohio for future generations.</p>
+<p class="wp-block-paragraph">Gifts to the Selinde Roosenburg Memorial Fund / Athens Conservancy Land Preservation are tax deductible and can be made through the <a href="https://appalachianohio.org/fund/the-selinde-roosenburg-memorial-fund/" target="_blank" rel="noreferrer noopener">Foundation for Appalachian Ohio here</a>.</p>
+</div>
+<div class="wp-block-column is-vertically-aligned-center is-layout-flow wp-block-column-is-layout-flow">
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="335" height="251" src="/wp-content/uploads/2025/06/lindy-senior-pic-small-version-copy-2.jpg" alt="" class="wp-image-6332" srcset="/wp-content/uploads/2025/06/lindy-senior-pic-small-version-copy-2.jpg 335w, /wp-content/uploads/2025/06/lindy-senior-pic-small-version-copy-2-300x225.jpg 300w" sizes="auto, (max-width: 335px) 100vw, 335px" /></figure>
+</div>
+</div>
+<p class="wp-block-paragraph"></p>

@@ -1,0 +1,16 @@
+---
+title: "Double the impact of your gift"
+date: "2024-10-22T05:18:14-04:00"
+excerpt: "Athens Conservancy announces a matching opportunity that will accelerate the impact of donors’ gifts. Every donation made to our Bluebell Fund will be matched dollar for dollar, thanks to a generous private gift that makes this match possible. The Bluebell Fund is a mission-centered resource supporting the core efforts of the Conservancy, from land acquisition…"
+image: {"src": "/wp-content/uploads/2024/10/Web-size-Groundhog-hike-2023-940-×-588-px-1.png", "width": 940, "height": 588, "alt": "Double the impact of your gift", "srcset": "/wp-content/uploads/2024/10/Web-size-Groundhog-hike-2023-940-×-588-px-1.png 940w, /wp-content/uploads/2024/10/Web-size-Groundhog-hike-2023-940-×-588-px-1-300x188.png 300w, /wp-content/uploads/2024/10/Web-size-Groundhog-hike-2023-940-×-588-px-1-768x480.png 768w", "sizes": "auto, (max-width: 940px) 100vw, 940px"}
+wpId: 5219
+bodyClass: "wp-singular post-template-default single single-post postid-5219 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-athensconservancy"
+---
+<p>Athens Conservancy announces a <strong>matching opportunity</strong> that will accelerate the impact of donors’ gifts. Every donation made to our Bluebell Fund will be matched dollar for dollar, thanks to a generous private gift that makes this match possible. The <strong>Bluebell Fund</strong> is a mission-centered resource supporting the core efforts of the Conservancy, from land acquisition and preservation to land management, outreach and education, community events and guided hikes, and more. The match also applies to any donation that is not restricted to a particular use.</p>
+<p>Here’s how it works. Now <strong>through Dec. 31, 2024</strong>, or while resources last, all donations will be <strong>matched $1 for every $1 donation</strong> made. That means a $100 donation becomes a $200 donation. A $1,000 donation becomes a $2,000 donation.</p>
+<p>Matching funds available total $50,000.</p>
+<p>“This is an unprecedented opportunity for individuals to double their impact and boost efforts to conserve land and protect beautiful natural spaces in the Athens County area,” says Donna Goodman, president of the board of directors. “We are thrilled to offer this match to donors, and are deeply grateful for the gift that makes it possible.”</p>
+<p>Donations may be made online at <a href="/donate/">AthensConservancy.org/donate</a> or by mail by sending a check to Athens Conservancy, PO Box 2281, Athens, OH 45701.</p>
+<p>If you have a question or would like information about giving via a stock or retirement account, please reach out to Victoria Ellwood at <a href="mailto:victoria@athensconservancy.org">victoria@athensconservancy.org  </a></p>
+<p>&nbsp;</p>
+<p><img fetchpriority="high" decoding="async" class="alignnone wp-image-4546 size-large" src="/wp-content/uploads/2023/11/Lindy-Preserve-2-1024x683.jpg" alt="" width="640" height="427" srcset="/wp-content/uploads/2023/11/Lindy-Preserve-2-1024x683.jpg 1024w, /wp-content/uploads/2023/11/Lindy-Preserve-2-300x200.jpg 300w, /wp-content/uploads/2023/11/Lindy-Preserve-2-768x512.jpg 768w, /wp-content/uploads/2023/11/Lindy-Preserve-2-1536x1024.jpg 1536w, /wp-content/uploads/2023/11/Lindy-Preserve-2.jpg 2048w" sizes="(max-width: 640px) 100vw, 640px" /></p>

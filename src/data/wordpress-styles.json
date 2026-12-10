@@ -1,0 +1,158 @@
+[
+ {
+  "href": "/assets/css/wordpress-1.css",
+  "trigger": null
+ },
+ {
+  "href": "/assets/css/block-wp-block-post-title-inline-css.css",
+  "trigger": "wp-block-post-title"
+ },
+ {
+  "href": "/assets/css/block-wp-block-post-date-inline-css.css",
+  "trigger": "wp-block-post-date"
+ },
+ {
+  "href": "/assets/css/block-wp-block-video-inline-css.css",
+  "trigger": "wp-block-video"
+ },
+ {
+  "href": "/assets/css/block-ollie-block-core-video-inline-css.css",
+  "trigger": "wp-block-video"
+ },
+ {
+  "href": "/assets/css/block-wp-block-post-excerpt-inline-css.css",
+  "trigger": "wp-block-post-excerpt"
+ },
+ {
+  "href": "/assets/css/block-ollie-block-core-post-excerpt-inline-css.css",
+  "trigger": "wp-block-post-excerpt"
+ },
+ {
+  "href": "/assets/css/wordpress-2.css",
+  "trigger": null
+ },
+ {
+  "href": "/assets/css/block-wp-block-post-template-inline-css.css",
+  "trigger": "wp-block-post-template"
+ },
+ {
+  "href": "/assets/css/block-ollie-block-core-post-template-inline-css.css",
+  "trigger": "wp-block-post-template"
+ },
+ {
+  "href": "/assets/css/block-wp-block-query-pagination-inline-css.css",
+  "trigger": "wp-block-query-pagination"
+ },
+ {
+  "href": "/assets/css/wordpress-3.css",
+  "trigger": null
+ },
+ {
+  "href": "/assets/css/block-lbb-lightbox-style-css.css",
+  "trigger": "wp-block-lbb-lightbox"
+ },
+ {
+  "href": "/assets/css/block-wp-block-spacer-inline-css.css",
+  "trigger": "wp-block-spacer"
+ },
+ {
+  "href": "/assets/css/block-wp-block-cover-css.css",
+  "trigger": "wp-block-cover"
+ },
+ {
+  "href": "/assets/css/block-ollie-block-core-cover-inline-css.css",
+  "trigger": "wp-block-cover"
+ },
+ {
+  "href": "/assets/css/wordpress-4.css",
+  "trigger": null
+ },
+ {
+  "href": "/assets/css/block-wp-block-media-text-inline-css.css",
+  "trigger": "wp-block-media-text"
+ },
+ {
+  "href": "/assets/css/block-makeiteasy-slide-style-inline-css.css",
+  "trigger": "wp-block-makeiteasy-slider"
+ },
+ {
+  "href": "/assets/css/block-makeiteasy-slider-style-css.css",
+  "trigger": "wp-block-makeiteasy-slider"
+ },
+ {
+  "href": "/assets/css/block-makeiteasy-slider-style-2-inline-css.css",
+  "trigger": "wp-block-makeiteasy-slider"
+ },
+ {
+  "href": "/assets/css/block-athcons-leaflet-css.css",
+  "trigger": "athcons-map"
+ },
+ {
+  "href": "/assets/css/block-athcons-map-css.css",
+  "trigger": "athcons-map"
+ },
+ {
+  "href": "/assets/css/block-wp-block-list-inline-css.css",
+  "trigger": "wp-block-list"
+ },
+ {
+  "href": "/assets/css/block-ollie-block-core-list-inline-css.css",
+  "trigger": "wp-block-list"
+ },
+ {
+  "href": "/assets/css/block-wp-block-image-inline-css.css",
+  "trigger": "wp-block-image"
+ },
+ {
+  "href": "/assets/css/block-ollie-block-core-image-inline-css.css",
+  "trigger": "wp-block-image"
+ },
+ {
+  "href": "/assets/css/block-wp-block-gallery-css.css",
+  "trigger": "wp-block-gallery"
+ },
+ {
+  "href": "/assets/css/block-ollie-block-core-gallery-inline-css.css",
+  "trigger": "wp-block-gallery"
+ },
+ {
+  "href": "/assets/css/block-wp-block-table-inline-css.css",
+  "trigger": "wp-block-table"
+ },
+ {
+  "href": "/assets/css/block-ollie-block-core-table-inline-css.css",
+  "trigger": "wp-block-table"
+ },
+ {
+  "href": "/assets/css/wordpress-5.css",
+  "trigger": null
+ },
+ {
+  "href": "/assets/css/block-wp-block-separator-inline-css.css",
+  "trigger": "wp-block-separator"
+ },
+ {
+  "href": "/assets/css/block-ollie-block-core-separator-inline-css.css",
+  "trigger": "wp-block-separator"
+ },
+ {
+  "href": "/assets/css/wordpress-6.css",
+  "trigger": null
+ },
+ {
+  "href": "/assets/css/block-wp-block-post-featured-image-inline-css.css",
+  "trigger": "wp-block-post-featured-image"
+ },
+ {
+  "href": "/assets/css/wordpress-7.css",
+  "trigger": null
+ },
+ {
+  "href": "/assets/css/block-lbb-custom-popup-css.css",
+  "trigger": "wp-block-lbb-lightbox"
+ },
+ {
+  "href": "/assets/css/wordpress-8.css",
+  "trigger": null
+ }
+]

@@ -1,0 +1,20 @@
+---
+/** Nature preserve pages: /preserve/<slug>/ */
+import type { GetStaticPaths } from 'astro';
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SinglePreserve from '../../templates/SinglePreserve.astro';
+
+export const getStaticPaths = (async () => {
+  const preserves = await getCollection('preserves');
+  return preserves.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}) satisfies GetStaticPaths;
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const bodyClass = entry.data.bodyClass ??
+  'wp-singular preserve-template preserve-template-preserve single single-preserve wp-custom-logo wp-embed-responsive wp-theme-athensconservancy';
+---
+<BaseLayout title={`${entry.data.title} – Athens Conservancy`} bodyClass={bodyClass} pageCss={entry.data.pageCss} plainTemplateParts>
+  <SinglePreserve preserve={entry}><Content /></SinglePreserve>
+</BaseLayout>

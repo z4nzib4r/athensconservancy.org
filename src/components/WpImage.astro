@@ -1,0 +1,9 @@
+---
+/** Renders a WordPress-style <img> (with srcset/sizes) from content front matter. */
+import type { HTMLAttributes } from 'astro/types';
+interface Props extends HTMLAttributes<'img'> {
+  image: { src: string; width?: number; height?: number; alt?: string; srcset?: string; sizes?: string };
+}
+const { image, ...rest } = Astro.props;
+---
+<img width={image.width} height={image.height} src={image.src} alt={image.alt ?? ''} srcset={image.srcset} sizes={image.sizes} {...rest} />

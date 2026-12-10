@@ -1,0 +1,10 @@
+---
+title: "Martin Dawson: New Volunteer Coordinator"
+date: "2024-03-07T15:14:01-05:00"
+excerpt: "We’re delighted to announce that Martin Dawson is the Conservancy’s new volunteer coordinator. Martin, who owns the local business PC Plus, says he loves to spend his free time outdoors and in the woods. Growing up, he played in the forested land near his Ohio home and enjoyed summers at a cottage on Lake Michigan.…"
+image: {"src": "/wp-content/uploads/2024/03/IMG_5049-2.jpg", "width": 576, "height": 389, "alt": "Martin Dawson: New Volunteer Coordinator", "srcset": "/wp-content/uploads/2024/03/IMG_5049-2.jpg 576w, /wp-content/uploads/2024/03/IMG_5049-2-300x203.jpg 300w", "sizes": "auto, (max-width: 576px) 100vw, 576px"}
+wpId: 4766
+bodyClass: "wp-singular post-template-default single single-post postid-4766 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-athensconservancy"
+---
+<p><img fetchpriority="high" decoding="async" class="size-medium wp-image-4767 alignleft" src="/wp-content/uploads/2024/03/IMG_5049-300x260.jpg" alt="" width="300" height="260" srcset="/wp-content/uploads/2024/03/IMG_5049-300x260.jpg 300w, /wp-content/uploads/2024/03/IMG_5049.jpg 576w" sizes="(max-width: 300px) 100vw, 300px" />We&#8217;re delighted to announce that Martin Dawson is the Conservancy’s new volunteer coordinator. Martin, who owns the local business PC Plus, says he loves to spend his free time outdoors and in the woods. Growing up, he played in the forested land near his Ohio home and enjoyed summers at a cottage on Lake Michigan. As a young adult, his interests turned to camping, backpacking, mountain-biking, rock-climbing, and other explorations. More recently, his interests have shifted to include more sedate hiking, meditating, and simply ‘being there’ in nature.</p>
+<p>Martin has lived in the Athens area for more than 20 years, and strives to do what he can to help preserve this beautiful area. Interested in volunteering?  Visit this <a href="/volunteer/">page</a>, or contact Martin at <a href="mailto:volunteer@athensconservancy.org">volunteer@athensconservancy.org</a></p>

@@ -1,0 +1,15 @@
+---
+title: "New benches! Awesome Eagle Scout project"
+date: "2023-10-18T14:00:30-04:00"
+excerpt: "Hikers on the John Knouse Trail in Canaan Preserve can now enjoy two new benches placed along the trail, thanks to an Eagle Scout project undertaken by Nathan Deering from local Boy Scout Troop 53. The benches were constructed in early August, with the troop hauling in all materials and building them themselves. The scouts…"
+image: {"src": "/wp-content/uploads/2023/10/boy.-scouts-by-dad-7.jpg", "width": 1280, "height": 960, "alt": "New benches! Awesome Eagle Scout project", "srcset": "/wp-content/uploads/2023/10/boy.-scouts-by-dad-7.jpg 1280w, /wp-content/uploads/2023/10/boy.-scouts-by-dad-7-300x225.jpg 300w, /wp-content/uploads/2023/10/boy.-scouts-by-dad-7-1024x768.jpg 1024w, /wp-content/uploads/2023/10/boy.-scouts-by-dad-7-768x576.jpg 768w", "sizes": "auto, (max-width: 1280px) 100vw, 1280px"}
+wpId: 4521
+bodyClass: "wp-singular post-template-default single single-post postid-4521 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-athensconservancy"
+---
+<p>Hikers on the John Knouse Trail in Canaan Preserve can now enjoy two new benches placed along the trail, thanks to an Eagle Scout project undertaken by Nathan Deering from local Boy Scout Troop 53. The benches were constructed in early August, with the troop hauling in all materials and building them themselves. The scouts are looking forward to further Eagle Scout project opportunities. Nathan’s other passions include writing and producing his own music, having released his own album <em>Hollow Grounds</em>.</p>
+<p>The idea for benches at that spot came from volunteer Jean Vandervaart of the Buckeye Trail Association, who helped build the trail.</p>
+<p>Board Member Chris O’Bara said, “The benches are a wonderful addition to the Athens Conservancy Trail system. These benches allow hikers to rest and enjoy a beautiful setting. This task completed by Nathan Deering as part of his Eagle Scout Project and the entire Troop 53 community demonstrates outstanding commitment to the continued support in outdoor recreation opportunities.”</p>
+<p>Board member Phil Cantino added, “Nathan’s benches offer a scenic and peaceful resting spot about halfway along the trail, with a view of a rock shelter and the sound of a waterfall in the winter and spring.”</p>
+<p>Board members Chris O’Bara and Dawn Handley will host a hike of the John Knouse Trail Saturday, Nov. 4, at 1 pm to check out the benches and admire the trail’s beauty along the way. All are welcome to join us!</p>
+<p>Directions to find the trailhead: From Athens, take Strouds Run Road into the state park and continue past the campgrounds and beach turnoffs. About a mile farther up a steep hill, there is a fork in the road. Turn right and follow Scatter Ridge Road 1.7 miles to the junction with Lake Hill Road, where there is a sign that says Horseman’s Area. Turn right and follow Lake Hill Road 0.5 miles to a parking area on the right.</p>
+<p>(<em>Article by Dawn Handley, Athens Conservancy board member</em>)</p>

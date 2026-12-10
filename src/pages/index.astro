@@ -1,0 +1,84 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageNoTitle from '../templates/PageNoTitle.astro';
+import HomeLatestPosts from '../components/HomeLatestPosts.astro';
+
+const bodyClass = "home wp-singular page-template page-template-page-no-title page page-id-5 wp-custom-logo wp-embed-responsive wp-theme-athensconservancy";
+const pageCss = ":root :where(.wp-block-button.is-style-button-brand-alt--3 .wp-block-button__link){background-color: var(--wp--preset--color--primary-alt);color: var(--wp--preset--color--primary-alt-accent);}";
+---
+<BaseLayout title="Athens Conservancy – a nonprofit land trust in Ohio that preserves wild and scenic places" bodyClass={bodyClass} pageCss={pageCss} scripts={['slider']}>
+<PageNoTitle>
+<div class="wp-block-group alignfull homepage-slider has-global-padding is-layout-constrained wp-container-core-group-is-layout-2efe2b56 wp-block-group-is-layout-constrained" style="min-height:300px;padding-right:0;padding-left:0">
+<div class="wp-block-group alignwide overlay has-background has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" style="background-color:#090d0682">
+<p class="has-text-align-center has-tertiary-color has-text-color has-link-color has-large-font-size wp-elements-6b455e9178537f0400a9fd8bf884f6b3 wp-block-paragraph" style="font-style:normal;font-weight:800">Protecting special spaces and wild places</p>
+<div class="wp-block-buttons is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-b7c91e0b wp-block-buttons-is-layout-flex">
+<div class="wp-block-button is-style-button-brand-alt is-style-button-brand-alt--3"><a class="wp-block-button__link has-base-font-size has-custom-font-size wp-element-button" href="/explore/" style="box-shadow:var(--wp--preset--shadow--small-dark)">Find a Preserve</a></div>
+<div class="wp-block-button is-style-fill"><a class="wp-block-button__link has-base-font-size has-custom-font-size wp-element-button" href="/donate/" style="box-shadow:var(--wp--preset--shadow--small-dark)">Make a Donation</a></div>
+</div>
+</div>
+<div class="wp-block-makeiteasy-slider alignfull swiper" data-settings="{&quot;slidesPerView&quot;:&quot;1&quot;,&quot;spaceBetween&quot;:15,&quot;loop&quot;:true,&quot;delay&quot;:10,&quot;pagination&quot;:{&quot;el&quot;:&quot;.swiper-pagination&quot;,&quot;clickable&quot;:true},&quot;navigation&quot;:{&quot;nextEl&quot;:&quot;.swiper-button-next-rt1&quot;,&quot;prevEl&quot;:&quot;.swiper-button-prev-rt1&quot;},&quot;autoplay&quot;:{&quot;delay&quot;:6000}}" style="min-height:400px;margin-top:0;margin-bottom:0;height:;aspect-ratio:unset;"><div class="swiper-wrapper">
+<div class="wp-block-makeiteasy-slide swiper-slide has-primary-alt-accent-background-color has-background" style="width:100%;aspect-ratio:unset;background-image:url(&apos;/wp-content/uploads/2025/06/log-hi-res.jpeg&apos;);background-size:cover;"></div>
+<div class="wp-block-makeiteasy-slide swiper-slide has-primary-alt-accent-background-color has-background" style="width:100%;background-image:url(&apos;/wp-content/uploads/2025/06/IMG_1849.jpeg&apos;);background-size:cover;"></div>
+<div class="wp-block-makeiteasy-slide swiper-slide has-primary-alt-accent-background-color has-background" style="width:100%;background-image:url(&apos;/wp-content/uploads/2025/06/IMG_9711.jpeg&apos;);background-size:cover;"></div>
+<div class="wp-block-makeiteasy-slide swiper-slide has-primary-alt-accent-background-color has-background" style="width:100%;background-image:url(&apos;/wp-content/uploads/2025/06/turkey-tail.jpeg&apos;);background-size:cover;"></div>
+<div class="wp-block-makeiteasy-slide swiper-slide has-primary-alt-accent-background-color has-background" style="width:100%;background-image:url(&apos;/wp-content/uploads/2025/06/IMG_0025.jpeg&apos;);background-size:cover;"></div>
+</div><div class="swiper-pagination swiper-pagination-rt1"></div><div class="swiper-button-prev swiper-button-prev-rt1" style="left:10px"></div><div class="swiper-button-next swiper-button-next-rt1" style="right:10px"></div></div>
+</div>
+<div class="wp-block-columns alignwide are-vertically-aligned-center is-layout-flex wp-container-core-columns-is-layout-1515e8bb wp-block-columns-is-layout-flex" style="margin-top:var(--wp--preset--spacing--x-large);margin-bottom:var(--wp--preset--spacing--x-large)">
+<div class="wp-block-column is-vertically-aligned-center is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:100%">
+<div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" style="margin-top:var(--wp--preset--spacing--x-large);margin-bottom:var(--wp--preset--spacing--x-large)">
+<h2 class="wp-block-heading has-primary-alt-accent-color has-text-color has-link-color wp-elements-493704726cbae3093ef4d70fb5bd589d">About Athens Conservancy</h2>
+<p class="wp-block-paragraph">Athens Conservancy is a nonprofit land trust in Ohio that&nbsp;preserves wild and scenic places&nbsp;for people to explore and enjoy, protects water quality, and maintains healthy, resilient ecosystems&nbsp;that support native biodiversity and help counteract the cause of climate change. The Conservancy’s lands in Athens County and surrounding areas are mostly forested and include ridge tops, stream bottoms, dramatic rock formations and beautiful vistas.</p>
+<div class="wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex">
+<div class="is-style-fill wp-block-button"><a class="wp-block-button__link wp-element-button" href="/about/">Learn more</a></div>
+</div>
+</div>
+</div>
+<div class="wp-block-column is-vertically-aligned-center is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:100%">
+<figure class="is-style-default wp-block-image size-large wp-lightbox-container"><img fetchpriority="high" decoding="async" width="1024" height="819" src="/wp-content/uploads/2026/07/map_AthensCounty_2026-1024x819.png" alt="Athens County Preserves Map" class="wp-image-11949" style="object-fit:cover" srcset="/wp-content/uploads/2026/07/map_AthensCounty_2026-1024x819.png 1024w, /wp-content/uploads/2026/07/map_AthensCounty_2026-300x240.png 300w, /wp-content/uploads/2026/07/map_AthensCounty_2026-768x614.png 768w, /wp-content/uploads/2026/07/map_AthensCounty_2026-1536x1229.png 1536w, /wp-content/uploads/2026/07/map_AthensCounty_2026.png 2000w" sizes="(max-width: 1024px) 100vw, 1024px" /><button class="lightbox-trigger"
+			type="button"
+			aria-haspopup="dialog"
+		>
+			<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="none" viewBox="0 0 12 12">
+				<path fill="#fff" d="M2 0a2 2 0 0 0-2 2v2h1.5V2a.5.5 0 0 1 .5-.5h2V0H2Zm2 10.5H2a.5.5 0 0 1-.5-.5V8H0v2a2 2 0 0 0 2 2h2v-1.5ZM8 12v-1.5h2a.5.5 0 0 0 .5-.5V8H12v2a2 2 0 0 1-2 2H8Zm2-12a2 2 0 0 1 2 2v2h-1.5V2a.5.5 0 0 0-.5-.5H8V0h2Z" />
+			</svg>
+		</button></figure>
+<div class="wp-block-buttons is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-b7c91e0b wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/explore/preserves-map/">View Interactive Map</a></div>
+</div>
+</div>
+</div>
+<div class="wp-block-group alignwide has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" style="margin-top:var(--wp--preset--spacing--medium);margin-bottom:var(--wp--preset--spacing--medium)">
+<HomeLatestPosts />
+<div class="wp-block-buttons is-content-justification-center is-layout-flex wp-container-core-buttons-is-layout-b7c91e0b wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/news/">More News &gt;</a></div>
+</div>
+</div>
+<div class="wp-block-group alignfull has-primary-alt-accent-background-color has-background has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" style="margin-top:var(--wp--preset--spacing--medium);margin-bottom:var(--wp--preset--spacing--large);padding-top:var(--wp--preset--spacing--large);padding-bottom:var(--wp--preset--spacing--large)">
+<h2 class="wp-block-heading has-text-align-center has-base-color has-text-color has-link-color wp-elements-ac1a60ba6a6ae649a61da2c913a092ec">Our Impact Since 2002</h2>
+<div class="wp-block-group is-content-justification-center is-layout-flex wp-container-core-group-is-layout-cb13ba4d wp-block-group-is-layout-flex">
+<div class="wp-block-group wp-container-content-b04ba3db has-global-padding is-layout-constrained wp-container-core-group-is-layout-21658a27 wp-block-group-is-layout-constrained">
+<figure class="wp-block-image aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1080" height="1080" src="/wp-content/uploads/2025/06/number-of-preserves-icon.png" alt="" class="wp-image-34" style="width:150px" srcset="/wp-content/uploads/2025/06/number-of-preserves-icon.png 1080w, /wp-content/uploads/2025/06/number-of-preserves-icon-300x300.png 300w, /wp-content/uploads/2025/06/number-of-preserves-icon-1024x1024.png 1024w, /wp-content/uploads/2025/06/number-of-preserves-icon-150x150.png 150w, /wp-content/uploads/2025/06/number-of-preserves-icon-768x768.png 768w" sizes="auto, (max-width: 1080px) 100vw, 1080px" /></figure>
+<p class="has-base-color has-text-color has-link-color has-text-align-center has-large-font-size wp-elements-65cb65ebb1e7288c6b86d442eba71e30 wp-block-paragraph" style="margin-top:0;padding-top:0;padding-bottom:0"><strong>6,200</strong></p>
+<p class="has-base-color has-text-color has-link-color has-text-align-center has-base-font-size wp-elements-08f47a702f6922a8ac6318250697ab7b wp-block-paragraph">Acres of Land Conserved</p>
+</div>
+<div class="wp-block-group wp-container-content-b04ba3db has-global-padding is-layout-constrained wp-container-core-group-is-layout-21658a27 wp-block-group-is-layout-constrained">
+<figure class="wp-block-image aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1080" height="1080" src="/wp-content/uploads/2025/06/miles-of-trails-icon.png" alt="" class="wp-image-33" style="width:150px" srcset="/wp-content/uploads/2025/06/miles-of-trails-icon.png 1080w, /wp-content/uploads/2025/06/miles-of-trails-icon-300x300.png 300w, /wp-content/uploads/2025/06/miles-of-trails-icon-1024x1024.png 1024w, /wp-content/uploads/2025/06/miles-of-trails-icon-150x150.png 150w, /wp-content/uploads/2025/06/miles-of-trails-icon-768x768.png 768w" sizes="auto, (max-width: 1080px) 100vw, 1080px" /></figure>
+<p class="has-base-color has-text-color has-link-color has-text-align-center has-large-font-size wp-elements-efcac2a692191261a9595cc4de52b152 wp-block-paragraph"><strong>12</strong></p>
+<p class="has-base-color has-text-color has-link-color has-text-align-center has-base-font-size wp-elements-8cf20d6ff45707c64c7715a75a97ebcf wp-block-paragraph">Miles of Foot Trails</p>
+</div>
+<div class="wp-block-group wp-container-content-b04ba3db has-global-padding is-layout-constrained wp-container-core-group-is-layout-21658a27 wp-block-group-is-layout-constrained">
+<figure class="wp-block-image aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1080" height="1080" src="/wp-content/uploads/2025/06/acres-conserved-icon.png" alt="" class="wp-image-32" style="width:150px" srcset="/wp-content/uploads/2025/06/acres-conserved-icon.png 1080w, /wp-content/uploads/2025/06/acres-conserved-icon-300x300.png 300w, /wp-content/uploads/2025/06/acres-conserved-icon-1024x1024.png 1024w, /wp-content/uploads/2025/06/acres-conserved-icon-150x150.png 150w, /wp-content/uploads/2025/06/acres-conserved-icon-768x768.png 768w" sizes="auto, (max-width: 1080px) 100vw, 1080px" /></figure>
+<p class="has-base-color has-text-color has-link-color has-text-align-center has-large-font-size wp-elements-03595b3412cc914b4cd0c240bea4cf34 wp-block-paragraph"><strong>18 </strong></p>
+<p class="has-base-color has-text-color has-link-color has-text-align-center has-base-font-size wp-elements-fd2c14eab8570aca46b77e21834c8eb2 wp-block-paragraph">Nature Preserves</p>
+</div>
+<div class="wp-block-group wp-container-content-b04ba3db has-global-padding is-layout-constrained wp-container-core-group-is-layout-21658a27 wp-block-group-is-layout-constrained">
+<figure class="wp-block-image aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="1080" height="1080" src="/wp-content/uploads/2025/06/species-protected-icon.png" alt="" class="wp-image-35" style="width:150px" srcset="/wp-content/uploads/2025/06/species-protected-icon.png 1080w, /wp-content/uploads/2025/06/species-protected-icon-300x300.png 300w, /wp-content/uploads/2025/06/species-protected-icon-1024x1024.png 1024w, /wp-content/uploads/2025/06/species-protected-icon-150x150.png 150w, /wp-content/uploads/2025/06/species-protected-icon-768x768.png 768w" sizes="auto, (max-width: 1080px) 100vw, 1080px" /></figure>
+<p class="has-base-color has-text-color has-link-color has-text-align-center has-large-font-size wp-elements-043c60667bb2140c3f8dd670764f10a1 wp-block-paragraph"><strong>1,054 </strong></p>
+<p class="has-base-color has-text-color has-link-color has-text-align-center has-base-font-size wp-elements-bc354de23ee9ce0c8385a7db4c5462f5 wp-block-paragraph">Species Observed</p>
+</div>
+</div>
+</div>
+<p class="wp-block-paragraph"></p>
+</PageNoTitle>
+</BaseLayout>

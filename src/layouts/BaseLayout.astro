@@ -1,0 +1,93 @@
+---
+/**
+ * Page shell reproducing the WordPress theme's document structure:
+ * <body class="…"> → skip link → .wp-site-blocks (header, main content, footer).
+ */
+import '../styles/site.css';
+import headerHtml from '../partials/header.html?raw';
+import footerHtml from '../partials/footer.html?raw';
+import { markCurrent } from '../lib/markCurrent';
+import wpStyles from '../data/wordpress-styles.json';
+
+interface Props {
+  /** Document <title>. */
+  title: string;
+  /** <body> class list (WordPress body classes; some theme CSS depends on them). */
+  bodyClass?: string;
+  /** Page-specific CSS (numbered gallery/layout rules). */
+  pageCss?: string;
+  /**
+   * Preserve pages use the header/footer template parts without the
+   * `site-header` / `site-footer` classes, exactly as the WordPress theme did.
+   */
+  plainTemplateParts?: boolean;
+  /** Extra vendor scripts this page needs. */
+  scripts?: ('slider' | 'map')[];
+  description?: string;
+  /** Block stylesheets not to load even if the block class appears (see posts' skipBlockStyles). */
+  skipBlockStyles?: string[];
+}
+
+const {
+  title,
+  bodyClass = 'wp-singular page wp-custom-logo wp-embed-responsive wp-theme-athensconservancy',
+  pageCss,
+  plainTemplateParts = false,
+  scripts = [],
+  description,
+  skipBlockStyles = [],
+} = Astro.props;
+
+const path = Astro.url.pathname;
+let header = markCurrent(headerHtml, path);
+let footer = markCurrent(footerHtml, path);
+if (plainTemplateParts) {
+  header = header.replace('<header class="site-header wp-block-template-part">', '<header class="wp-block-template-part">');
+  footer = footer.replace('<footer class="site-footer wp-block-template-part">', '<footer class="wp-block-template-part">');
+}
+const canonical = new URL(path, Astro.site);
+
+// WordPress only loaded a block's CSS on pages that contain that block (and some of
+// those rules affect other elements), so do the same: include each block stylesheet
+// only when its block class appears on the page.
+const content = await Astro.slots.render('default');
+const pageHtml = header + content + footer;
+const hasClass = (name: string) => new RegExp(`class="[^"]*\\b${name}\\b`).test(pageHtml);
+const stylesheets = wpStyles.filter((s) => !s.trigger || (hasClass(s.trigger) && !skipBlockStyles.includes(s.trigger))).map((s) => s.href);
+---
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="max-image-preview:large" />
+    <title>{title}</title>
+    <!-- Original WordPress theme + block CSS, served unprocessed so it behaves exactly as before. -->
+    {stylesheets.map((href) => <link rel="stylesheet" href={href} />)}
+    {description && <meta name="description" content={description} />}
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" type="application/rss+xml" title="Athens Conservancy » Feed" href="/feed.xml" />
+    <link rel="icon" href="/wp-content/uploads/2025/06/cropped-athensconservancy_fernonly-32x32.png" sizes="32x32" />
+    <link rel="icon" href="/wp-content/uploads/2025/06/cropped-athensconservancy_fernonly-192x192.png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/wp-content/uploads/2025/06/cropped-athensconservancy_fernonly-180x180.png" />
+    <meta name="msapplication-TileImage" content="/wp-content/uploads/2025/06/cropped-athensconservancy_fernonly-270x270.png" />
+    {pageCss && <style is:inline set:html={pageCss} />}
+  </head>
+  <body class={bodyClass}>
+    <a class="skip-link screen-reader-text" id="wp-skip-link" href="#wp--skip-link--target">Skip to content</a>
+    <div class="wp-site-blocks">
+      <Fragment set:html={header} />
+      <Fragment set:html={content} />
+      <Fragment set:html={footer} />
+    </div>
+    <script>
+      import '../scripts/random-galleries';
+      import '../scripts/navigation';
+      import '../scripts/lightbox';
+      import '../scripts/placeholder-forms';
+    </script>
+    {scripts.includes('slider') && <script is:inline defer src="/assets/plugins/makeiteasy-slider/build/swiper-init.js"></script>}
+    {scripts.includes('map') && <script is:inline src="/assets/plugins/athensconservancy-map/assets/js/leaflet.min.js"></script>}
+    {scripts.includes('map') && <script is:inline src="/assets/plugins/athensconservancy-map/assets/js/map-frontend.js"></script>}
+  </body>
+</html>

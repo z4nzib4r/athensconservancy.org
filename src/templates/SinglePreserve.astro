@@ -1,0 +1,12 @@
+---
+/** WordPress single "preserve" template: cover image with title, back link, content. */
+import WpImage from '../components/WpImage.astro';
+import type { CollectionEntry } from 'astro:content';
+interface Props { preserve: CollectionEntry<'preserves'> }
+const { preserve } = Astro.props;
+const { title, image } = preserve.data;
+---
+<main id="wp--skip-link--target" class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" style="margin-top:0;margin-bottom:var(--wp--preset--spacing--small)">
+<div class="wp-block-cover alignfull is-light is-style-blur-image-less has-aspect-ratio" style="padding-top:var(--wp--preset--spacing--x-large);padding-bottom:var(--wp--preset--spacing--x-large);aspect-ratio:auto;min-height:unset;"><span aria-hidden="true" class="wp-block-cover__background has-primary-alt-accent-background-color has-background-dim"></span>{image && <WpImage image={image} class="wp-block-cover__image-background wp-post-image" data-object-fit="cover" decoding="async" fetchpriority="high" />}<div class="wp-block-cover__inner-container has-global-padding is-layout-constrained wp-block-cover-is-layout-constrained"><h2 class="has-text-align-center has-link-color wp-elements-aa3257dee1492b58ae9f59da07da3d55 wp-block-post-title has-text-color has-tertiary-color has-x-large-font-size">{title}</h2></div></div>
+<p class="has-primary-color has-text-color has-link-color has-small-font-size wp-elements-898a775af471bcc6a018952515932d32 wp-block-paragraph" style="margin-top:var(--wp--preset--spacing--small);margin-bottom:var(--wp--preset--spacing--small)">&lt; <a href="/explore/preserves/">All Preserves</a></p>
+<div class="entry-content wp-block-post-content has-global-padding is-layout-constrained wp-block-post-content-is-layout-constrained"><slot /></div></main>

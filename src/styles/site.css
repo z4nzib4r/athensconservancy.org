@@ -1,0 +1,26 @@
+/*
+ * Styles added in the Astro rebuild (everything else in wordpress.css is the
+ * original WordPress theme/block CSS, unchanged).
+ */
+
+/* Placeholder shown where the GiveWP donation form used to be embedded. */
+.form-placeholder {
+  box-sizing: border-box;
+  max-width: 51.5rem;
+  margin: 0 auto;
+  padding: var(--wp--preset--spacing--large);
+  border: 2px dashed rgba(0, 0, 0, 0.25);
+  border-radius: 0.5rem;
+  background: #fff;
+  color: var(--wp--preset--color--main, #1e1e1e);
+  text-align: center;
+}
+.form-placeholder__title {
+  margin: 0 0 0.5em;
+  font-size: var(--wp--preset--font-size--medium);
+  font-weight: 700;
+}
+.form-placeholder__text {
+  margin: 0;
+  font-size: var(--wp--preset--font-size--small);
+}

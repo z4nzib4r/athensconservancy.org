@@ -73,8 +73,12 @@ a "not connected yet" notice (`src/scripts/placeholder-forms.ts`):
 - **Newsletter sign-up** in the footer of every page (`src/partials/footer.html`), previously Contact Form 7.
 - **Contact form** on `/about/contact-us/`, previously Contact Form 7.
 - **Search box** in the footer menu area, previously WordPress search.
-- **Donation forms** (GiveWP) on `/donate/` and `/forest-campaign/` are replaced by a
-  `.form-placeholder` box.
+- **Donation form** (GiveWP) on `/donate/` is replaced by a `.form-placeholder` box.
+- **Donate buttons** on `/forest-campaign/` keep their look but show a notice when clicked
+  (they used to open the GiveWP form in a pop-up).
+- **Campaign figures** on `/forest-campaign/` (goal progress, top/average donation, recent
+  donations, top donors) are a snapshot of what GiveWP showed on the day of the migration.
+  They no longer update, including the "13 hours ago"-style times.
 
 To connect a form, give it a real `action` (or a script) and remove its
 `data-placeholder-form` attribute.

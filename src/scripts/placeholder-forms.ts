@@ -26,3 +26,10 @@ document.querySelectorAll<HTMLFormElement>('form[data-placeholder-form]').forEac
     }
   });
 });
+
+// GiveWP "Donate" buttons that used to open the donation form in a pop-up.
+document.querySelectorAll<HTMLButtonElement>('button[data-placeholder-donate]').forEach((button) => {
+  button.addEventListener('click', () => {
+    window.alert('The online donation form is not connected yet. Please email info@athensconservancy.org in the meantime.');
+  });
+});

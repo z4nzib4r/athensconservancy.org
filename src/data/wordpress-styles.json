@@ -8,6 +8,14 @@
   "trigger": "wp-block-post-title"
  },
  {
+  "href": "/assets/css/block-givewp-campaign-goal-style-inline-css.css",
+  "trigger": "wp-block-givewp-campaign-goal"
+ },
+ {
+  "href": "/assets/css/block-givewp-campaign-stats-block-style-inline-css.css",
+  "trigger": "wp-block-givewp-campaign-stats-block"
+ },
+ {
   "href": "/assets/css/block-wp-block-post-date-inline-css.css",
   "trigger": "wp-block-post-date"
  },
@@ -84,12 +92,28 @@
   "trigger": "wp-block-makeiteasy-slider"
  },
  {
+  "href": "/assets/css/block-givewp-campaign-donations-style-inline-css.css",
+  "trigger": "wp-block-givewp-campaign-donations"
+ },
+ {
+  "href": "/assets/css/block-givewp-campaign-donors-style-inline-css.css",
+  "trigger": "wp-block-givewp-campaign-donors"
+ },
+ {
   "href": "/assets/css/block-athcons-leaflet-css.css",
   "trigger": "athcons-map"
  },
  {
   "href": "/assets/css/block-athcons-map-css.css",
   "trigger": "athcons-map"
+ },
+ {
+  "href": "/assets/css/block-givewp-donation-form-embed-app-css.css",
+  "trigger": "givewp-donation-form-modal__open"
+ },
+ {
+  "href": "/assets/css/block-givewp-campaign-donate-button-style-inline-css.css",
+  "trigger": "wp-block-givewp-campaign-donate-button"
  },
  {
   "href": "/assets/css/block-wp-block-list-inline-css.css",

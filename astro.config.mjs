@@ -2,6 +2,7 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { satteri } from '@astrojs/markdown-satteri';
+import basePath from './integrations/base-path.mjs';
 
 // https://astro.build/config
 export default defineConfig({
@@ -9,7 +10,8 @@ export default defineConfig({
   // WordPress served every URL with a trailing slash; keep URLs identical.
   trailingSlash: 'always',
   build: { format: 'directory' },
-  integrations: [sitemap()],
+  // BASE_PATH is set only when hosting under a sub-path (GitHub Pages' default URL).
+  integrations: [sitemap(), basePath(process.env.BASE_PATH ?? '')],
   markdown: {
     // Post/page bodies are WordPress block HTML; don't let markdown touch punctuation.
     processor: satteri({ features: { smartPunctuation: false } }),

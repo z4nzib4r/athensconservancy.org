@@ -64,6 +64,8 @@ const stylesheets = wpStyles.filter((s) => !s.trigger || (hasClass(s.trigger) &&
     <title>{title}</title>
     <!-- Original WordPress theme + block CSS, served unprocessed so it behaves exactly as before. -->
     {stylesheets.map((href) => <link rel="stylesheet" href={href} />)}
+    {/* GiveWP campaign blocks (forest campaign page) use Inter, as on WordPress. */}
+    {hasClass('wp-block-givewp-campaign-[a-z-]+') && <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />}
     {description && <meta name="description" content={description} />}
     <link rel="canonical" href={canonical} />
     <link rel="alternate" type="application/rss+xml" title="Athens Conservancy » Feed" href="/feed.xml" />
